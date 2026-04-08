@@ -1,136 +1,216 @@
-# 📘 Week 1 — Python Foundations Practice
+# 📘 Week 1 — Python Foundations & Intermediate Concepts
 
 ---
 
 ## 📌 Overview
-This document summarizes the concepts covered during **Week 1 of Python learning**. It includes foundational topics such as control flow, data structures, error handling, object-oriented programming, type hints, iterators, generators, and context managers. The focus is on understanding core Python concepts and their practical applications.
+This repository documents the concepts covered during **Week 1 of Python learning**. The focus was on building a strong foundation in Python along with exploring intermediate concepts such as asynchronous programming, data validation, typing systems, and logging.
+
+The learning approach included:
+- Conceptual understanding
+- Hands-on coding practice
+- Real-world implementation
 
 ---
 
 ## 🔁 Control Flow
-Control flow is used to control the execution of a program based on conditions and loops.
 
 ### 📚 Topics Covered
-- Conditional Statements (`if`, `elif`, `else`)
-- For Loop (fixed iterations)
-- While Loop (condition-based repetition)
-- Loop Control Statements:
-  - `break` → stops loop execution
-  - `continue` → skips current iteration
-  - `pass` → placeholder with no action
+- Conditional statements (`if`, `elif`, `else`)
+- Loops (`for`, `while`)
+- Loop control:
+  - `break`
+  - `continue`
+  - `pass`
 
 ### 🎯 Key Understanding
-Control flow enables decision-making and efficient repetition of tasks in programs.
+Control flow enables decision-making and efficient execution of repetitive tasks.
 
 ---
 
 ## 🗂️ Data Structures
-Python provides built-in structures to store and manage data efficiently.
 
 ### 📚 Topics Covered
-- **List** → ordered, mutable collection
-- **Tuple** → ordered, immutable collection
-- **Set** → unordered collection of unique elements
-- **Dictionary** → key-value pair storage
+- **List** → Ordered, mutable
+- **Tuple** → Ordered, immutable
+- **Set** → Unordered, unique elements
+- **Dictionary** → Key-value storage
 
 ### 🎯 Key Understanding
-Each data structure is selected based on requirements such as mutability, uniqueness, and lookup efficiency.
+Selecting the appropriate data structure improves performance and efficiency.
 
 ---
 
 ## ⚠️ Error Handling
-Error handling ensures that programs execute safely without unexpected crashes.
 
 ### 📚 Topics Covered
-- `try-except` block
-- Handling invalid user input
-- `finally` block (always executes)
+- `try-except` blocks
+- Handling invalid inputs
+- `finally` block
 
 ### 🎯 Key Understanding
-It improves program reliability by gracefully managing runtime errors.
+Error handling ensures program stability and prevents unexpected crashes.
 
 ---
 
 ## 🧠 Object-Oriented Programming (OOP)
-OOP is a programming paradigm based on objects and classes.
 
 ### 📚 Topics Covered
-- Class and Object creation
+- Classes and objects
 - Constructor (`__init__`)
-- Methods and attributes
-- `self` keyword
-- Static Methods
-- Class Methods
+- Instance methods and attributes
+- Static methods and class methods
+- Inheritance
+- Composition
+- Abstract classes
 
 ### 🎯 Key Understanding
-OOP helps structure programs using real-world modeling concepts, improving modularity and reusability.
+OOP promotes modular, reusable, and scalable code design.
 
 ---
 
 ## 🚨 Custom Exceptions
-Custom exceptions allow developers to define application-specific error conditions.
 
-### 📚 Key Points
-- Creating user-defined exception classes
-- Using `raise` to trigger exceptions
-- Implementing custom validation rules
+### 📚 Topics Covered
+- Creating custom exception classes
+- Using `raise`
+- Implementing validation logic
 
 ### 🎯 Key Understanding
-Custom exceptions provide better control over error handling in applications.
+Custom exceptions provide better control over application-specific errors.
 
 ---
 
 ## 🏷️ Type Hints & Typing
-Type hints define expected data types in Python code.
 
 ### 📚 Topics Covered
-- `List`, `Dict`, `Tuple` type annotations
-- `Optional` types (value or `None`)
-- Function input and return type annotations
+- Function annotations
+- `List`, `Dict`, `Tuple`
+- `Union`, `Optional`
 
 ### 🎯 Key Understanding
-Type hints improve code readability and help prevent type-related errors during development.
+Type hints improve code readability and help detect errors early.
 
 ---
 
-## 🔄 Iterators
-Iterators allow sequential access to elements in a collection.
+## 🔷 Advanced Typing Concepts
 
-### 📚 Key Points
-- Conversion using `iter()`
-- Access using `next()`
-- Maintains internal state during iteration
+### 📚 Topics Covered
+- `TypedDict`
+- `Annotated`
+- Nested typing structures
 
 ### 🎯 Key Understanding
-Iterators enable memory-efficient traversal of data structures.
+Enhances structure and predictability in large-scale applications.
 
 ---
 
-## ⚙️ Generators
-Generators produce values one at a time using `yield`.
+## 🔄 Iterators & Generators
 
 ### 📚 Topics Covered
-- Generator functions
+- Iterators (`iter()`, `next()`)
+- Generators (`yield`)
 - Generator expressions
-- Iteration using loops and `next()`
 
 ### 🎯 Key Understanding
-Generators are memory efficient and ideal for working with large datasets.
+Efficient memory usage through lazy evaluation.
 
 ---
 
 ## 📁 Context Managers
-Context managers handle resource management automatically.
 
 ### 📚 Topics Covered
-- `with` statement for file handling
-- Custom context manager using `__enter__` and `__exit__`
+- `with` statement
+- Custom context managers (`__enter__`, `__exit__`)
 
 ### 🎯 Key Understanding
-They ensure proper resource cleanup, such as automatically closing files after use.
+Ensures proper resource management and cleanup.
 
 ---
 
+## ⚡ Async Python
+
+### 📚 Topics Covered
+- `async` and `await`
+- Event loop basics
+- `asyncio`
+- Non-blocking execution
+
+### 🎯 Key Understanding
+Improves performance in I/O-bound and concurrent operations.
+
+---
+
+## 🧾 Pydantic (Data Validation & Parsing)
+
+### 📚 Topics Covered
+- `BaseModel`
+- Runtime validation
+- Automatic type conversion
+- Field constraints (`Field`)
+- Custom validators (`@field_validator`)
+- Nested models
+- Validation error handling
+
+### 🎯 Key Understanding
+Ensures structured and validated data handling, especially useful in APIs.
+
+---
+
+## 🪵 Logging
+
+### 📚 Topics Covered
+- Logging levels (`DEBUG`, `INFO`, `WARNING`, `ERROR`)
+- `basicConfig`
+- File logging
+- Log formatting
+
+### 🎯 Key Understanding
+Logging is essential for debugging, monitoring, and maintaining applications.
+
+---
+
+## 🏗️ Project Structure
+
+### 📚 Topics Covered
+- Modular file organization
+- Separation of concerns
+- Virtual environments (`venv`)
+
+### 🎯 Key Understanding
+A clean project structure improves scalability and maintainability.
+
+---
+
+## 💻 Practical Implementation
+
+During this week:
+- Practiced all concepts through coding exercises
+- Implemented examples in **Jupyter Notebook (.ipynb)**
+- Applied:
+  - Async programming
+  - Pydantic validation
+  - Logging techniques
+  - Type-safe coding
+
+---
 
 ## 🚀 Outcome
-This week established a strong foundation in Python programming, preparing for advanced topics such as frameworks, APIs, and AI/ML development.
+
+By completing this week, I have:
+- Built a strong foundation in Python
+- Gained understanding of core and intermediate concepts
+- Developed the ability to write clean and maintainable code
+
+This prepares me for:
+- Backend development (FastAPI / Django)
+- API development
+- Async systems
+- AI/ML workflows
+
+---
+
+## 📎 Notes
+- All implementations are available in notebooks and scripts
+- Focus on best practices and real-world applications
+
+---
